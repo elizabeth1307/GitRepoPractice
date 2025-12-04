@@ -8,7 +8,7 @@ public class Class1 {
 @Test	
 public void class1() {
 		
-		Reporter.log("git push succesfull",true);
+		Reporter.log("git push done",true);
 	}
 
 }
